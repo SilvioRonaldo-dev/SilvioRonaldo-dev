@@ -12,7 +12,6 @@ Acredito que bom software nasce da combinação entre técnica e criatividade �
 
 - 🎯 Foco em **Full Stack Development**
 - 📚 Sempre aprendendo algo novo
-- 🚀 Buscando minha primeira grande oportunidade na área
 
 ---
 
